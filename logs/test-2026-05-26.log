@@ -1,0 +1,308 @@
+[2026-05-26 22:33:53] [INFO ] TestListener - onStart
+[2026-05-26 22:33:53] [INFO ] Register01_Verify_Valid_Register - Starting before class - intialize webdriver
+[2026-05-26 22:33:54] [INFO ] Register01_Verify_Valid_Register - Starting before method - create test in extent reporttest_valid_register
+[2026-05-26 22:33:54] [INFO ] TestListener - onTestStart
+[2026-05-26 22:33:54] [INFO ] Register01_Verify_Valid_Register - Buoc 1: Mo trinh duyet va truy cap vao trang Demo1
+[2026-05-26 22:33:55] [INFO ] Register01_Verify_Valid_Register - Buoc 2: Click vao link 'Dang ky' tren thanh dieu huong
+[2026-05-26 22:33:55] [INFO ] TopBarNavigation - Clicking on element with locator:By.linkText: Đăng Kýand timeout10second
+[2026-05-26 22:33:55] [INFO ] TopBarNavigation - Waiting for element clickable with lcatorBy.linkText: Đăng Kýand timeout10second
+[2026-05-26 22:33:55] [INFO ] Register01_Verify_Valid_Register - Buoc 3: Nhap thong tin hop le vao form dang ky
+[2026-05-26 22:33:55] [INFO ] Register01_Verify_Valid_Register - Buoc 4: Nhap thong tin hop le vao o tai khoan
+[2026-05-26 22:33:55] [INFO ] RegisterPage - Inputting text: '77a872e8-e41e-4255-ab4e-b2af006146d7' into element with locator:By.id: taiKhoanand timeout: 10second
+[2026-05-26 22:33:55] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: taiKhoanand timeout10second
+[2026-05-26 22:33:55] [INFO ] Register01_Verify_Valid_Register - Buoc 5: Nhap thong tin hop le vao o mat khau 
+[2026-05-26 22:33:55] [INFO ] RegisterPage - Inputting text: '123456' into element with locator:By.id: matKhauand timeout: 10second
+[2026-05-26 22:33:55] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: matKhauand timeout10second
+[2026-05-26 22:33:55] [INFO ] Register01_Verify_Valid_Register - Buoc 6: Nhap thong tin hop le vao o nhap lai mat khau
+[2026-05-26 22:33:55] [INFO ] RegisterPage - Inputting text: '123456' into element with locator:By.id: confirmPassWordand timeout: 10second
+[2026-05-26 22:33:55] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: confirmPassWordand timeout10second
+[2026-05-26 22:33:55] [INFO ] Register01_Verify_Valid_Register - Buoc 7: Nhap thong tin hop le vao o Ho ten
+[2026-05-26 22:33:55] [INFO ] RegisterPage - Inputting text: 'John Johnson' into element with locator:By.id: hoTenand timeout: 10second
+[2026-05-26 22:33:55] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: hoTenand timeout10second
+[2026-05-26 22:33:56] [INFO ] Register01_Verify_Valid_Register - Buoc 8: Nhap thong tin hop le vao o email
+[2026-05-26 22:33:56] [INFO ] RegisterPage - Inputting text: '77a872e8-e41e-4255-ab4e-b2af006146d7@example.com' into element with locator:By.id: emailand timeout: 10second
+[2026-05-26 22:33:56] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: emailand timeout10second
+[2026-05-26 22:33:56] [INFO ] Register01_Verify_Valid_Register - Buoc 9: click vao button'Dang ky'
+[2026-05-26 22:33:56] [INFO ] RegisterPage - Clicking on element with locator:By.className: MuiButton-labeland timeout10second
+[2026-05-26 22:33:56] [INFO ] RegisterPage - Waiting for element clickable with lcatorBy.className: MuiButton-labeland timeout10second
+[2026-05-26 22:33:56] [INFO ] Register01_Verify_Valid_Register - Buoc 10: Kiem tra message 'Dang ky thanh cong' hien thi
+[2026-05-26 22:33:56] [INFO ] CommonDialog - Getting text from element with locator:By.id: swal2-titleand timeout:10second
+[2026-05-26 22:33:56] [INFO ] CommonDialog - Waiting for element visible with lcatorBy.id: swal2-titleand timeout10second
+[2026-05-26 22:34:06] [INFO ] TestListener - onTestFailure: test_valid_register - FAILED
+[2026-05-26 22:34:06] [ERROR] TestListener - Exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.id: swal2-title, but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#swal2\-title"}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.5', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: /var/folders/bx/zk_yclrn3vq...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53713}, goog:processID: 5908, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:53713/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5b52e1361448988bcfd23fc969dc87ee
+[2026-05-26 22:34:06] [INFO ] TestListener - Saved screenshot: /Users/baotran/Documents/CyberSoft/class15-selenium-framework/test_output/screenshots/test_valid_register_20260526_10_34_06.png
+[2026-05-26 22:34:06] [INFO ] Register01_Verify_Valid_Register - Starting after method - check test result and capture screenshot if failedtest_valid_register
+[2026-05-26 22:34:07] [INFO ] Register01_Verify_Valid_Register - Starting after class - quit webdriver
+[2026-05-26 22:34:07] [INFO ] TestListener - onFinish
+[2026-05-26 22:34:07] [INFO ] Register01_Verify_Valid_Register - Starting after suit - flush extent report
+[2026-05-26 22:34:07] [INFO ] Register01_Verify_Valid_Register - ----Suit finished----
+[2026-05-26 22:34:40] [INFO ] TestListener - onStart
+[2026-05-26 22:34:40] [INFO ] Register01_Verify_Valid_Register - Starting before class - intialize webdriver
+[2026-05-26 22:34:41] [INFO ] Register01_Verify_Valid_Register - Starting before method - create test in extent reporttest_valid_register
+[2026-05-26 22:34:41] [INFO ] TestListener - onTestStart
+[2026-05-26 22:34:41] [INFO ] Register01_Verify_Valid_Register - Buoc 1: Mo trinh duyet va truy cap vao trang Demo1
+[2026-05-26 22:34:42] [INFO ] Register01_Verify_Valid_Register - Buoc 2: Click vao link 'Dang ky' tren thanh dieu huong
+[2026-05-26 22:34:42] [INFO ] TopBarNavigation - Clicking on element with locator:By.linkText: Đăng Kýand timeout10second
+[2026-05-26 22:34:42] [INFO ] TopBarNavigation - Waiting for element clickable with lcatorBy.linkText: Đăng Kýand timeout10second
+[2026-05-26 22:34:42] [INFO ] Register01_Verify_Valid_Register - Buoc 3: Nhap thong tin hop le vao form dang ky
+[2026-05-26 22:34:42] [INFO ] Register01_Verify_Valid_Register - Buoc 4: Nhap thong tin hop le vao o tai khoan
+[2026-05-26 22:34:42] [INFO ] RegisterPage - Inputting text: 'b211eaa0-6a7e-412f-bfd8-4f407569fa8d' into element with locator:By.id: taiKhoanand timeout: 10second
+[2026-05-26 22:34:42] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: taiKhoanand timeout10second
+[2026-05-26 22:34:42] [INFO ] Register01_Verify_Valid_Register - Buoc 5: Nhap thong tin hop le vao o mat khau 
+[2026-05-26 22:34:42] [INFO ] RegisterPage - Inputting text: '123456' into element with locator:By.id: matKhauand timeout: 10second
+[2026-05-26 22:34:42] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: matKhauand timeout10second
+[2026-05-26 22:34:42] [INFO ] Register01_Verify_Valid_Register - Buoc 6: Nhap thong tin hop le vao o nhap lai mat khau
+[2026-05-26 22:34:42] [INFO ] RegisterPage - Inputting text: '123456' into element with locator:By.id: confirmPassWordand timeout: 10second
+[2026-05-26 22:34:42] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: confirmPassWordand timeout10second
+[2026-05-26 22:34:43] [INFO ] Register01_Verify_Valid_Register - Buoc 7: Nhap thong tin hop le vao o Ho ten
+[2026-05-26 22:34:43] [INFO ] RegisterPage - Inputting text: 'John Johnson' into element with locator:By.id: hoTenand timeout: 10second
+[2026-05-26 22:34:43] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: hoTenand timeout10second
+[2026-05-26 22:34:43] [INFO ] Register01_Verify_Valid_Register - Buoc 8: Nhap thong tin hop le vao o email
+[2026-05-26 22:34:43] [INFO ] RegisterPage - Inputting text: 'b211eaa0-6a7e-412f-bfd8-4f407569fa8d@example.com' into element with locator:By.id: emailand timeout: 10second
+[2026-05-26 22:34:43] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: emailand timeout10second
+[2026-05-26 22:34:43] [INFO ] Register01_Verify_Valid_Register - Buoc 9: click vao button'Dang ky'
+[2026-05-26 22:34:43] [INFO ] RegisterPage - Clicking on element with locator:By.className: MuiButton-labeland timeout10second
+[2026-05-26 22:34:43] [INFO ] RegisterPage - Waiting for element clickable with lcatorBy.className: MuiButton-labeland timeout10second
+[2026-05-26 22:34:43] [INFO ] Register01_Verify_Valid_Register - Buoc 10: Kiem tra message 'Dang ky thanh cong' hien thi
+[2026-05-26 22:34:43] [INFO ] CommonDialog - Getting text from element with locator:By.id: swal2-titleand timeout:10second
+[2026-05-26 22:34:43] [INFO ] CommonDialog - Waiting for element visible with lcatorBy.id: swal2-titleand timeout10second
+[2026-05-26 22:34:53] [INFO ] TestListener - onTestFailure: test_valid_register - FAILED
+[2026-05-26 22:34:53] [ERROR] TestListener - Exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.id: swal2-title, but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#swal2\-title"}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.5', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: /var/folders/bx/zk_yclrn3vq...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53937}, goog:processID: 5970, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:53937/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1365d69929620de19e23c21fd7289f38
+[2026-05-26 22:34:54] [INFO ] TestListener - Saved screenshot: /Users/baotran/Documents/CyberSoft/class15-selenium-framework/test_output/screenshots/test_valid_register_20260526_10_34_54.png
+[2026-05-26 22:34:54] [INFO ] Register01_Verify_Valid_Register - Starting after method - check test result and capture screenshot if failedtest_valid_register
+[2026-05-26 22:34:54] [INFO ] Register01_Verify_Valid_Register - Starting after class - quit webdriver
+[2026-05-26 22:34:54] [INFO ] TestListener - onFinish
+[2026-05-26 22:34:54] [INFO ] Register01_Verify_Valid_Register - Starting after suit - flush extent report
+[2026-05-26 22:34:54] [INFO ] Register01_Verify_Valid_Register - ----Suit finished----
+[2026-05-26 22:39:17] [INFO ] TestListener - onStart
+[2026-05-26 22:39:17] [INFO ] Register01_Verify_Valid_Register - Starting before class - intialize webdriver
+[2026-05-26 22:39:18] [INFO ] Register01_Verify_Valid_Register - Starting before method - create test in extent reporttest_valid_register
+[2026-05-26 22:39:18] [INFO ] TestListener - onTestStart
+[2026-05-26 22:39:18] [INFO ] Register01_Verify_Valid_Register - Buoc 1: Mo trinh duyet va truy cap vao trang Demo1
+[2026-05-26 22:39:20] [INFO ] Register01_Verify_Valid_Register - Buoc 2: Click vao link 'Dang ky' tren thanh dieu huong
+[2026-05-26 22:39:20] [INFO ] TopBarNavigation - Clicking on element with locator:By.linkText: Đăng Kýand timeout10second
+[2026-05-26 22:39:20] [INFO ] TopBarNavigation - Waiting for element clickable with lcatorBy.linkText: Đăng Kýand timeout10second
+[2026-05-26 22:39:20] [INFO ] Register01_Verify_Valid_Register - Buoc 3: Nhap thong tin hop le vao form dang ky
+[2026-05-26 22:39:20] [INFO ] Register01_Verify_Valid_Register - Buoc 4: Nhap thong tin hop le vao o tai khoan
+[2026-05-26 22:39:20] [INFO ] RegisterPage - Inputting text: 'a99cf21a-9ebc-486a-84d2-683ddaddee5f' into element with locator:By.id: taiKhoanand timeout: 10second
+[2026-05-26 22:39:20] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: taiKhoanand timeout10second
+[2026-05-26 22:39:20] [INFO ] Register01_Verify_Valid_Register - Buoc 5: Nhap thong tin hop le vao o mat khau 
+[2026-05-26 22:39:20] [INFO ] RegisterPage - Inputting text: '123456' into element with locator:By.id: matKhauand timeout: 10second
+[2026-05-26 22:39:20] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: matKhauand timeout10second
+[2026-05-26 22:39:20] [INFO ] Register01_Verify_Valid_Register - Buoc 6: Nhap thong tin hop le vao o nhap lai mat khau
+[2026-05-26 22:39:20] [INFO ] RegisterPage - Inputting text: '123456' into element with locator:By.id: confirmPassWordand timeout: 10second
+[2026-05-26 22:39:20] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: confirmPassWordand timeout10second
+[2026-05-26 22:39:20] [INFO ] Register01_Verify_Valid_Register - Buoc 7: Nhap thong tin hop le vao o Ho ten
+[2026-05-26 22:39:20] [INFO ] RegisterPage - Inputting text: 'John Johnson' into element with locator:By.id: hoTenand timeout: 10second
+[2026-05-26 22:39:20] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: hoTenand timeout10second
+[2026-05-26 22:39:20] [INFO ] Register01_Verify_Valid_Register - Buoc 8: Nhap thong tin hop le vao o email
+[2026-05-26 22:39:20] [INFO ] RegisterPage - Inputting text: 'a99cf21a-9ebc-486a-84d2-683ddaddee5f@example.com' into element with locator:By.id: emailand timeout: 10second
+[2026-05-26 22:39:20] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: emailand timeout10second
+[2026-05-26 22:39:20] [INFO ] Register01_Verify_Valid_Register - Buoc 9: click vao button'Dang ky'
+[2026-05-26 22:39:20] [INFO ] RegisterPage - Clicking on element with locator:By.className: //button[@type='submit']and timeout10second
+[2026-05-26 22:39:20] [INFO ] RegisterPage - Waiting for element clickable with lcatorBy.className: //button[@type='submit']and timeout10second
+[2026-05-26 22:39:31] [INFO ] TestListener - onTestFailure: test_valid_register - FAILED
+[2026-05-26 22:39:31] [ERROR] TestListener - Exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by By.className: //button[@type='submit'] to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: Unable to find element with locator By.className: //button[@type='submit'].
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.5', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: /var/folders/bx/zk_yclrn3vq...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55085}, goog:processID: 6064, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:55085/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 82641bd4d50c789df5da45c3806ae339
+[2026-05-26 22:39:31] [INFO ] TestListener - onTestFailure: test_valid_register - FAILED
+[2026-05-26 22:39:31] [ERROR] TestListener - Exception: org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=148.0.7778.179)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.5', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [82641bd4d50c789df5da45c3806ae339, screenshot {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: /var/folders/bx/zk_yclrn3vq...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55085}, goog:processID: 6064, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:55085/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 82641bd4d50c789df5da45c3806ae339
+[2026-05-26 22:39:31] [INFO ] Register01_Verify_Valid_Register - Starting after class - quit webdriver
+[2026-05-26 22:39:31] [INFO ] TestListener - onFinish
+[2026-05-26 22:39:46] [INFO ] TestListener - onStart
+[2026-05-26 22:39:46] [INFO ] Register01_Verify_Valid_Register - Starting before class - intialize webdriver
+[2026-05-26 22:39:47] [INFO ] Register01_Verify_Valid_Register - Starting before method - create test in extent reporttest_valid_register
+[2026-05-26 22:39:47] [INFO ] TestListener - onTestStart
+[2026-05-26 22:39:47] [INFO ] Register01_Verify_Valid_Register - Buoc 1: Mo trinh duyet va truy cap vao trang Demo1
+[2026-05-26 22:39:51] [INFO ] Register01_Verify_Valid_Register - Buoc 2: Click vao link 'Dang ky' tren thanh dieu huong
+[2026-05-26 22:39:51] [INFO ] TopBarNavigation - Clicking on element with locator:By.linkText: Đăng Kýand timeout10second
+[2026-05-26 22:39:51] [INFO ] TopBarNavigation - Waiting for element clickable with lcatorBy.linkText: Đăng Kýand timeout10second
+[2026-05-26 22:39:51] [INFO ] Register01_Verify_Valid_Register - Buoc 3: Nhap thong tin hop le vao form dang ky
+[2026-05-26 22:39:51] [INFO ] Register01_Verify_Valid_Register - Buoc 4: Nhap thong tin hop le vao o tai khoan
+[2026-05-26 22:39:51] [INFO ] RegisterPage - Inputting text: 'd8f9a25d-b255-4848-b7a1-1ba14ac6a702' into element with locator:By.id: taiKhoanand timeout: 10second
+[2026-05-26 22:39:51] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: taiKhoanand timeout10second
+[2026-05-26 22:39:51] [INFO ] Register01_Verify_Valid_Register - Buoc 5: Nhap thong tin hop le vao o mat khau 
+[2026-05-26 22:39:51] [INFO ] RegisterPage - Inputting text: '123456' into element with locator:By.id: matKhauand timeout: 10second
+[2026-05-26 22:39:51] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: matKhauand timeout10second
+[2026-05-26 22:39:51] [INFO ] Register01_Verify_Valid_Register - Buoc 6: Nhap thong tin hop le vao o nhap lai mat khau
+[2026-05-26 22:39:51] [INFO ] RegisterPage - Inputting text: '123456' into element with locator:By.id: confirmPassWordand timeout: 10second
+[2026-05-26 22:39:51] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: confirmPassWordand timeout10second
+[2026-05-26 22:39:51] [INFO ] Register01_Verify_Valid_Register - Buoc 7: Nhap thong tin hop le vao o Ho ten
+[2026-05-26 22:39:51] [INFO ] RegisterPage - Inputting text: 'John Johnson' into element with locator:By.id: hoTenand timeout: 10second
+[2026-05-26 22:39:51] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: hoTenand timeout10second
+[2026-05-26 22:39:51] [INFO ] Register01_Verify_Valid_Register - Buoc 8: Nhap thong tin hop le vao o email
+[2026-05-26 22:39:51] [INFO ] RegisterPage - Inputting text: 'd8f9a25d-b255-4848-b7a1-1ba14ac6a702@example.com' into element with locator:By.id: emailand timeout: 10second
+[2026-05-26 22:39:51] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: emailand timeout10second
+[2026-05-26 22:39:51] [INFO ] Register01_Verify_Valid_Register - Buoc 9: click vao button'Dang ky'
+[2026-05-26 22:39:51] [INFO ] RegisterPage - Clicking on element with locator:By.className: MuiButton-labeland timeout10second
+[2026-05-26 22:39:51] [INFO ] RegisterPage - Waiting for element clickable with lcatorBy.className: MuiButton-labeland timeout10second
+[2026-05-26 22:39:51] [INFO ] Register01_Verify_Valid_Register - Buoc 10: Kiem tra message 'Dang ky thanh cong' hien thi
+[2026-05-26 22:39:51] [INFO ] CommonDialog - Getting text from element with locator:By.id: swal2-titleand timeout:10second
+[2026-05-26 22:39:51] [INFO ] CommonDialog - Waiting for element visible with lcatorBy.id: swal2-titleand timeout10second
+[2026-05-26 22:40:01] [INFO ] TestListener - onTestFailure: test_valid_register - FAILED
+[2026-05-26 22:40:01] [ERROR] TestListener - Exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.id: swal2-title, but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#swal2\-title"}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.5', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: /var/folders/bx/zk_yclrn3vq...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55238}, goog:processID: 6118, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:55238/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: eb265d24546edec4d6e65c738b15b175
+[2026-05-26 22:40:02] [INFO ] TestListener - Saved screenshot: /Users/baotran/Documents/CyberSoft/class15-selenium-framework/test_output/screenshots/test_valid_register_20260526_10_40_02.png
+[2026-05-26 22:40:02] [INFO ] Register01_Verify_Valid_Register - Starting after method - check test result and capture screenshot if failedtest_valid_register
+[2026-05-26 22:40:03] [INFO ] Register01_Verify_Valid_Register - Starting after class - quit webdriver
+[2026-05-26 22:40:03] [INFO ] TestListener - onFinish
+[2026-05-26 22:40:03] [INFO ] Register01_Verify_Valid_Register - Starting after suit - flush extent report
+[2026-05-26 22:40:03] [INFO ] Register01_Verify_Valid_Register - ----Suit finished----
+[2026-05-26 22:43:20] [INFO ] TestListener - onStart
+[2026-05-26 22:43:20] [INFO ] Register01_Verify_Valid_Register - Starting before class - intialize webdriver
+[2026-05-26 22:43:21] [INFO ] Register01_Verify_Valid_Register - Starting before method - create test in extent reporttest_valid_register
+[2026-05-26 22:43:21] [INFO ] TestListener - onTestStart
+[2026-05-26 22:43:21] [INFO ] Register01_Verify_Valid_Register - Buoc 1: Mo trinh duyet va truy cap vao trang Demo1
+[2026-05-26 22:43:22] [INFO ] Register01_Verify_Valid_Register - Buoc 2: Click vao link 'Dang ky' tren thanh dieu huong
+[2026-05-26 22:43:22] [INFO ] TopBarNavigation - Clicking on element with locator:By.linkText: Đăng Kýand timeout10second
+[2026-05-26 22:43:22] [INFO ] TopBarNavigation - Waiting for element clickable with lcatorBy.linkText: Đăng Kýand timeout10second
+[2026-05-26 22:43:22] [INFO ] Register01_Verify_Valid_Register - Buoc 3: Nhap thong tin hop le vao form dang ky
+[2026-05-26 22:43:22] [INFO ] Register01_Verify_Valid_Register - Buoc 4: Nhap thong tin hop le vao o tai khoan
+[2026-05-26 22:43:22] [INFO ] RegisterPage - Inputting text: 'd4e9f649-edf4-4a93-9df8-f28ba6ca9055' into element with locator:By.id: taiKhoanand timeout: 10second
+[2026-05-26 22:43:22] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: taiKhoanand timeout10second
+[2026-05-26 22:43:22] [INFO ] Register01_Verify_Valid_Register - Buoc 5: Nhap thong tin hop le vao o mat khau 
+[2026-05-26 22:43:22] [INFO ] RegisterPage - Inputting text: '123456' into element with locator:By.id: matKhauand timeout: 10second
+[2026-05-26 22:43:22] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: matKhauand timeout10second
+[2026-05-26 22:43:22] [INFO ] Register01_Verify_Valid_Register - Buoc 6: Nhap thong tin hop le vao o nhap lai mat khau
+[2026-05-26 22:43:22] [INFO ] RegisterPage - Inputting text: '123456' into element with locator:By.id: confirmPassWordand timeout: 10second
+[2026-05-26 22:43:22] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: confirmPassWordand timeout10second
+[2026-05-26 22:43:22] [INFO ] Register01_Verify_Valid_Register - Buoc 7: Nhap thong tin hop le vao o Ho ten
+[2026-05-26 22:43:22] [INFO ] RegisterPage - Inputting text: 'John Johnson' into element with locator:By.id: hoTenand timeout: 10second
+[2026-05-26 22:43:22] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: hoTenand timeout10second
+[2026-05-26 22:43:22] [INFO ] Register01_Verify_Valid_Register - Buoc 8: Nhap thong tin hop le vao o email
+[2026-05-26 22:43:22] [INFO ] RegisterPage - Inputting text: 'd4e9f649-edf4-4a93-9df8-f28ba6ca9055@example.com' into element with locator:By.id: emailand timeout: 10second
+[2026-05-26 22:43:22] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: emailand timeout10second
+[2026-05-26 22:43:22] [INFO ] Register01_Verify_Valid_Register - Buoc 9: click vao button'Dang ky'
+[2026-05-26 22:43:22] [INFO ] RegisterPage - Clicking on element with locator:By.className: //button[@type='submit']and timeout10second
+[2026-05-26 22:43:22] [INFO ] RegisterPage - Waiting for element clickable with lcatorBy.className: //button[@type='submit']and timeout10second
+[2026-05-26 22:43:33] [INFO ] TestListener - onTestFailure: test_valid_register - FAILED
+[2026-05-26 22:43:33] [ERROR] TestListener - Exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element found by By.className: //button[@type='submit'] to be clickable, but the element was not found: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":".\/\/button\[\@type\=\'submit\'\]"}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.5', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: /var/folders/bx/zk_yclrn3vq...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56145}, goog:processID: 6216, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:56145/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 475a24126e4db42492ca36ec76e2c44b
+[2026-05-26 22:43:33] [INFO ] TestListener - Saved screenshot: /Users/baotran/Documents/CyberSoft/class15-selenium-framework/test_output/screenshots/test_valid_register_20260526_10_43_33.png
+[2026-05-26 22:43:33] [INFO ] Register01_Verify_Valid_Register - Starting after method - check test result and capture screenshot if failedtest_valid_register
+[2026-05-26 22:43:34] [INFO ] Register01_Verify_Valid_Register - Starting after class - quit webdriver
+[2026-05-26 22:43:34] [INFO ] TestListener - onFinish
+[2026-05-26 22:43:34] [INFO ] Register01_Verify_Valid_Register - Starting after suit - flush extent report
+[2026-05-26 22:43:34] [INFO ] Register01_Verify_Valid_Register - ----Suit finished----
+[2026-05-26 22:44:55] [INFO ] TestListener - onStart
+[2026-05-26 22:44:55] [INFO ] Register01_Verify_Valid_Register - Starting before class - intialize webdriver
+[2026-05-26 22:44:57] [INFO ] Register01_Verify_Valid_Register - Starting before method - create test in extent reporttest_valid_register
+[2026-05-26 22:44:57] [INFO ] TestListener - onTestStart
+[2026-05-26 22:44:57] [INFO ] Register01_Verify_Valid_Register - Buoc 1: Mo trinh duyet va truy cap vao trang Demo1
+[2026-05-26 22:44:58] [INFO ] Register01_Verify_Valid_Register - Buoc 2: Click vao link 'Dang ky' tren thanh dieu huong
+[2026-05-26 22:44:58] [INFO ] TopBarNavigation - Clicking on element with locator:By.linkText: Đăng Kýand timeout10second
+[2026-05-26 22:44:58] [INFO ] TopBarNavigation - Waiting for element clickable with lcatorBy.linkText: Đăng Kýand timeout10second
+[2026-05-26 22:44:58] [INFO ] Register01_Verify_Valid_Register - Buoc 3: Nhap thong tin hop le vao form dang ky
+[2026-05-26 22:44:58] [INFO ] Register01_Verify_Valid_Register - Buoc 4: Nhap thong tin hop le vao o tai khoan
+[2026-05-26 22:44:58] [INFO ] RegisterPage - Inputting text: '3a5afc9a-b205-4211-bec5-2396b58d4b94' into element with locator:By.id: taiKhoanand timeout: 10second
+[2026-05-26 22:44:58] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: taiKhoanand timeout10second
+[2026-05-26 22:44:58] [INFO ] Register01_Verify_Valid_Register - Buoc 5: Nhap thong tin hop le vao o mat khau 
+[2026-05-26 22:44:58] [INFO ] RegisterPage - Inputting text: '123456' into element with locator:By.id: matKhauand timeout: 10second
+[2026-05-26 22:44:58] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: matKhauand timeout10second
+[2026-05-26 22:44:58] [INFO ] Register01_Verify_Valid_Register - Buoc 6: Nhap thong tin hop le vao o nhap lai mat khau
+[2026-05-26 22:44:58] [INFO ] RegisterPage - Inputting text: '123456' into element with locator:By.id: confirmPassWordand timeout: 10second
+[2026-05-26 22:44:58] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: confirmPassWordand timeout10second
+[2026-05-26 22:44:58] [INFO ] Register01_Verify_Valid_Register - Buoc 7: Nhap thong tin hop le vao o Ho ten
+[2026-05-26 22:44:58] [INFO ] RegisterPage - Inputting text: 'John Johnson' into element with locator:By.id: hoTenand timeout: 10second
+[2026-05-26 22:44:58] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: hoTenand timeout10second
+[2026-05-26 22:44:58] [INFO ] Register01_Verify_Valid_Register - Buoc 8: Nhap thong tin hop le vao o email
+[2026-05-26 22:44:58] [INFO ] RegisterPage - Inputting text: '3a5afc9a-b205-4211-bec5-2396b58d4b94@example.com' into element with locator:By.id: emailand timeout: 10second
+[2026-05-26 22:44:58] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: emailand timeout10second
+[2026-05-26 22:44:58] [INFO ] Register01_Verify_Valid_Register - Buoc 9: click vao button'Dang ky'
+[2026-05-26 22:44:58] [INFO ] RegisterPage - Clicking on element with locator:By.xpath: //button[@type='submit']and timeout10second
+[2026-05-26 22:44:58] [INFO ] RegisterPage - Waiting for element clickable with lcatorBy.xpath: //button[@type='submit']and timeout10second
+[2026-05-26 22:44:58] [INFO ] Register01_Verify_Valid_Register - Buoc 10: Kiem tra message 'Dang ky thanh cong' hien thi
+[2026-05-26 22:44:58] [INFO ] CommonDialog - Getting text from element with locator:By.id: swal2-titleand timeout:10second
+[2026-05-26 22:44:58] [INFO ] CommonDialog - Waiting for element visible with lcatorBy.id: swal2-titleand timeout10second
+[2026-05-26 22:45:08] [INFO ] TestListener - onTestFailure: test_valid_register - FAILED
+[2026-05-26 22:45:08] [ERROR] TestListener - Exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.id: swal2-title, but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#swal2\-title"}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.5', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: /var/folders/bx/zk_yclrn3vq...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56571}, goog:processID: 6291, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:56571/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1729737e36788e7ddcc58d6715f59fc8
+[2026-05-26 22:45:09] [INFO ] TestListener - Saved screenshot: /Users/baotran/Documents/CyberSoft/class15-selenium-framework/test_output/screenshots/test_valid_register_20260526_10_45_09.png
+[2026-05-26 22:45:09] [INFO ] Register01_Verify_Valid_Register - Starting after method - check test result and capture screenshot if failedtest_valid_register
+[2026-05-26 22:45:10] [INFO ] Register01_Verify_Valid_Register - Starting after class - quit webdriver
+[2026-05-26 22:45:10] [INFO ] TestListener - onFinish
+[2026-05-26 22:45:10] [INFO ] Register01_Verify_Valid_Register - Starting after suit - flush extent report
+[2026-05-26 22:45:10] [INFO ] Register01_Verify_Valid_Register - ----Suit finished----
+[2026-05-26 22:45:18] [INFO ] TestListener - onStart
+[2026-05-26 22:45:18] [INFO ] Register01_Verify_Valid_Register - Starting before class - intialize webdriver
+[2026-05-26 22:45:19] [INFO ] Register01_Verify_Valid_Register - Starting before method - create test in extent reporttest_valid_register
+[2026-05-26 22:45:19] [INFO ] TestListener - onTestStart
+[2026-05-26 22:45:19] [INFO ] Register01_Verify_Valid_Register - Buoc 1: Mo trinh duyet va truy cap vao trang Demo1
+[2026-05-26 22:45:21] [INFO ] Register01_Verify_Valid_Register - Buoc 2: Click vao link 'Dang ky' tren thanh dieu huong
+[2026-05-26 22:45:21] [INFO ] TopBarNavigation - Clicking on element with locator:By.linkText: Đăng Kýand timeout10second
+[2026-05-26 22:45:21] [INFO ] TopBarNavigation - Waiting for element clickable with lcatorBy.linkText: Đăng Kýand timeout10second
+[2026-05-26 22:45:21] [INFO ] Register01_Verify_Valid_Register - Buoc 3: Nhap thong tin hop le vao form dang ky
+[2026-05-26 22:45:21] [INFO ] Register01_Verify_Valid_Register - Buoc 4: Nhap thong tin hop le vao o tai khoan
+[2026-05-26 22:45:21] [INFO ] RegisterPage - Inputting text: '587d5b3e-5933-4db0-b397-5f49527dcbc4' into element with locator:By.id: taiKhoanand timeout: 10second
+[2026-05-26 22:45:21] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: taiKhoanand timeout10second
+[2026-05-26 22:45:21] [INFO ] Register01_Verify_Valid_Register - Buoc 5: Nhap thong tin hop le vao o mat khau 
+[2026-05-26 22:45:21] [INFO ] RegisterPage - Inputting text: '123456' into element with locator:By.id: matKhauand timeout: 10second
+[2026-05-26 22:45:21] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: matKhauand timeout10second
+[2026-05-26 22:45:21] [INFO ] Register01_Verify_Valid_Register - Buoc 6: Nhap thong tin hop le vao o nhap lai mat khau
+[2026-05-26 22:45:21] [INFO ] RegisterPage - Inputting text: '123456' into element with locator:By.id: confirmPassWordand timeout: 10second
+[2026-05-26 22:45:21] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: confirmPassWordand timeout10second
+[2026-05-26 22:45:21] [INFO ] Register01_Verify_Valid_Register - Buoc 7: Nhap thong tin hop le vao o Ho ten
+[2026-05-26 22:45:21] [INFO ] RegisterPage - Inputting text: 'John Johnson' into element with locator:By.id: hoTenand timeout: 10second
+[2026-05-26 22:45:21] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: hoTenand timeout10second
+[2026-05-26 22:45:21] [INFO ] Register01_Verify_Valid_Register - Buoc 8: Nhap thong tin hop le vao o email
+[2026-05-26 22:45:21] [INFO ] RegisterPage - Inputting text: '587d5b3e-5933-4db0-b397-5f49527dcbc4@example.com' into element with locator:By.id: emailand timeout: 10second
+[2026-05-26 22:45:21] [INFO ] RegisterPage - Waiting for element visible with lcatorBy.id: emailand timeout10second
+[2026-05-26 22:45:21] [INFO ] Register01_Verify_Valid_Register - Buoc 9: click vao button'Dang ky'
+[2026-05-26 22:45:21] [INFO ] RegisterPage - Clicking on element with locator:By.className: MuiButton-labeland timeout10second
+[2026-05-26 22:45:21] [INFO ] RegisterPage - Waiting for element clickable with lcatorBy.className: MuiButton-labeland timeout10second
+[2026-05-26 22:45:21] [INFO ] Register01_Verify_Valid_Register - Buoc 10: Kiem tra message 'Dang ky thanh cong' hien thi
+[2026-05-26 22:45:21] [INFO ] CommonDialog - Getting text from element with locator:By.id: swal2-titleand timeout:10second
+[2026-05-26 22:45:21] [INFO ] CommonDialog - Waiting for element visible with lcatorBy.id: swal2-titleand timeout10second
+[2026-05-26 22:45:31] [INFO ] TestListener - onTestFailure: test_valid_register - FAILED
+[2026-05-26 22:45:31] [ERROR] TestListener - Exception: org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element found by By.id: swal2-title, but... org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#swal2\-title"}.
+(tried for 10 seconds with 500 milliseconds interval)
+Build info: version: '4.43.0', revision: 'dd0f534'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '26.5', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 148.0.7778.179, chrome: {chromedriverVersion: 148.0.7778.178 (d096af1c9e9..., userDataDir: /var/folders/bx/zk_yclrn3vq...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56697}, goog:processID: 6356, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:56697/devtoo..., se:cdpVersion: 148.0.7778.179, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 85b53d2728d546f6956dd83925c1bb34
+[2026-05-26 22:45:32] [INFO ] TestListener - Saved screenshot: /Users/baotran/Documents/CyberSoft/class15-selenium-framework/test_output/screenshots/test_valid_register_20260526_10_45_32.png
+[2026-05-26 22:45:32] [INFO ] Register01_Verify_Valid_Register - Starting after method - check test result and capture screenshot if failedtest_valid_register
+[2026-05-26 22:45:33] [INFO ] Register01_Verify_Valid_Register - Starting after class - quit webdriver
+[2026-05-26 22:45:33] [INFO ] TestListener - onFinish
+[2026-05-26 22:45:33] [INFO ] Register01_Verify_Valid_Register - Starting after suit - flush extent report
+[2026-05-26 22:45:33] [INFO ] Register01_Verify_Valid_Register - ----Suit finished----
