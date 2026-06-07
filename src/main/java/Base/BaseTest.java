@@ -1,15 +1,17 @@
 package Base;
 
 import Report.ExtentReportManager;
-import driver.ChromeDriverManager;
+import driver.AndroidDriverManager;
 import driver.DriverFactory;
 import driver.DriverManager;
+import driver.DriverManagerFactory;
+import io.appium.java_client.AppiumDriver;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.openqa.selenium.WebDriver;
 import org.testng.ITestResult;
 import org.testng.annotations.*;
-import org.testng.internal.annotations.IBeforeMethod;
+import utils.ConfigManager;
 
 import java.lang.reflect.Method;
 
@@ -26,11 +28,14 @@ public class BaseTest {
 
     @BeforeClass
     public void BeforeClass(){
-        LOG.info("Starting before class - intialize webdriver");
-        DriverManager driverManager = new ChromeDriverManager();
-        driverManager.createWebDriver();
+        LOG.info("Starting before class - initialize driver");
+        String platform = ConfigManager.getProperty("platform");
+        DriverManager driverManager = DriverManagerFactory.getDriverManager(platform);
 
-        WebDriver driver = driverManager.getDriver();
+       // DriverManager driverManager = new AndroidDriverManager();
+        driverManager.createDriver();
+
+        AppiumDriver driver = driverManager.getDriver();
         DriverFactory.setDriverThreadLocal(driver);
     }
 

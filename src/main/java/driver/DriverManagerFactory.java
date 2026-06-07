@@ -1,17 +1,13 @@
 package driver;
 
 public class DriverManagerFactory {
-    public static DriverManager getDriverManager(String browser){
-        if (browser.equalsIgnoreCase("chrome")){
-            return new ChromeDriverManager();
-        } else if (browser.equalsIgnoreCase("firefox")) {
-            return new FireFoxDriverManager();
-        } else if (browser.equalsIgnoreCase("edge")) {
-            return new EdgeDriverManager();
-        } else if (browser.equalsIgnoreCase("safari")) {
-            return new SafariDriverManager();
+    public static DriverManager getDriverManager(String platform){
+        if(platform.equalsIgnoreCase("android")){
+            return new AndroidDriverManager();
+        } else if(platform.equalsIgnoreCase("ios")){
+            return new IOSDriverManager();
         } else {
-            throw new IllegalArgumentException("Browser not supported:" +browser);
+            throw new IllegalArgumentException("Platform not supported: " + platform);
         }
     }
 }
